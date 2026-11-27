@@ -93,6 +93,10 @@ export default [
         text: "Agents基础设施",
         link: "/AI应用/09.Agents基础设施/01. 课程导言.md",
       },
+      {
+        text: "飞书RAG实战",
+        link: "/AI应用/10.飞书RAG实战/01. 课程导言.md",
+      },
     ],
   },
   //项目
